@@ -10,7 +10,7 @@
     window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
   </script>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5X4987NF"></script>
-  <meta name="description" content="BROTOTO is a French studio creating accessible mobile games and playful experiences. Explore our games, including Idle Egg Tycoon." data-fr-content="BROTOTO est un studio français de jeux mobiles accessibles et d'expériences ludiques. Découvrez nos jeux, dont Idle Egg Tycoon.">
+  <meta name="description" content="BROTOTO is a French studio creating accessible mobile games and playful experiences. Explore our games, including Monster Kitchen and Idle Egg Tycoon." data-fr-content="BROTOTO est un studio français de jeux mobiles accessibles et d'expériences ludiques. Découvrez nos jeux, dont Monster Kitchen et Idle Egg Tycoon.">
   <meta name="theme-color" content="#fbe5de">
   <title data-fr="BROTOTO — Jeux mobiles et expériences ludiques">BROTOTO — Mobile Games &amp; Playful Experiences</title>
   <link rel="icon" type="image/png" href="/favicon.png">
@@ -21,7 +21,7 @@
   <meta property="og:site_name" content="BROTOTO">
   <meta property="og:url" content="https://brototo.fr/" data-fr-content="https://brototo.fr/?lang=fr">
   <meta property="og:title" content="BROTOTO — Mobile Games &amp; Playful Experiences" data-fr-content="BROTOTO — Jeux mobiles et expériences ludiques">
-  <meta property="og:description" content="BROTOTO is a French studio creating accessible mobile games and playful experiences. Explore our games, including Idle Egg Tycoon." data-fr-content="BROTOTO est un studio français de jeux mobiles accessibles et d'expériences ludiques. Découvrez nos jeux, dont Idle Egg Tycoon.">
+  <meta property="og:description" content="BROTOTO is a French studio creating accessible mobile games and playful experiences. Explore our games, including Monster Kitchen and Idle Egg Tycoon." data-fr-content="BROTOTO est un studio français de jeux mobiles accessibles et d'expériences ludiques. Découvrez nos jeux, dont Monster Kitchen et Idle Egg Tycoon.">
   <meta property="og:locale" content="en_US" data-fr-content="fr_FR">
   <meta property="og:locale:alternate" content="fr_FR" data-fr-content="en_US">
   <meta property="og:image" content="https://brototo.fr/assets/social-card.png">
@@ -31,7 +31,7 @@
   <meta property="og:image:alt" content="BROTOTO — mobile games and playful experiences" data-fr-content="BROTOTO — jeux mobiles et expériences ludiques">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BROTOTO — Mobile Games &amp; Playful Experiences" data-fr-content="BROTOTO — Jeux mobiles et expériences ludiques">
-  <meta name="twitter:description" content="BROTOTO is a French studio creating accessible mobile games and playful experiences. Explore our games, including Idle Egg Tycoon." data-fr-content="BROTOTO est un studio français de jeux mobiles accessibles et d'expériences ludiques. Découvrez nos jeux, dont Idle Egg Tycoon.">
+  <meta name="twitter:description" content="BROTOTO is a French studio creating accessible mobile games and playful experiences. Explore our games, including Monster Kitchen and Idle Egg Tycoon." data-fr-content="BROTOTO est un studio français de jeux mobiles accessibles et d'expériences ludiques. Découvrez nos jeux, dont Monster Kitchen et Idle Egg Tycoon.">
   <meta name="twitter:image" content="https://brototo.fr/assets/social-card.png">
   <meta name="twitter:image:alt" content="BROTOTO — mobile games and playful experiences" data-fr-content="BROTOTO — jeux mobiles et expériences ludiques">
   <script type="application/ld+json">
@@ -113,11 +113,11 @@
     .section-top p { max-width: 330px; margin-bottom: 4px; color: #635d77; }
     .section-label { color: #895570; font-size: 12px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; }
     h2 { margin-bottom: 0; font-size: clamp(38px, 5vw, 60px); line-height: 1.03; letter-spacing: -.055em; }
-    .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
     .project { position: relative; min-height: 280px; padding: 32px; border-radius: 26px; overflow: hidden; display: flex; flex-direction: column; align-items: start; justify-content: end; }
     .project::after { content: ''; position: absolute; width: 230px; height: 230px; border: 38px solid rgba(255,255,255,.25); border-radius: 50%; right: -36px; top: -45px; }
     .project > * { position: relative; z-index: 1; }
-    .project.couple { background: linear-gradient(135deg, #ffe0c9, #f7cad4); }
+    .project.kitchen { background: linear-gradient(135deg, #ffe0c9, #f7cad4); }
     .project.egg { background: linear-gradient(135deg, #e7d8ff, #c9e7f3); }
     .project-icon { position: absolute; z-index: 2; top: 22px; right: 22px; width: 72px; height: 72px; border-radius: 18px; }
     .pill { padding: 6px 11px; border-radius: 50px; background: rgba(255,255,255,.6); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -197,11 +197,12 @@
           <p data-fr="Des idées ludiques, pensées pour partager de bons moments.">Playful ideas made for sharing good times.</p>
         </div>
         <div class="projects">
-          <article class="project couple">
-            <span class="pill" data-fr="Jeux à deux">Games for two</span>
-            <h3>Couple Arena</h3>
-            <p data-fr="Des jeux et expériences interactives à partager en couple.">Games and interactive experiences for couples.</p>
-            <a href="https://couple-arena.com" data-fr="Découvrir Couple Arena ↗">Explore Couple Arena ↗</a>
+          <article class="project kitchen">
+            <img class="project-icon" src="/games/monster-kitchen/assets/icon.png" alt="" width="512" height="512" loading="lazy">
+            <span class="pill" data-fr="Jeu mobile">Mobile game</span>
+            <h3>Monster Kitchen</h3>
+            <p data-fr="Préparez des potions, créez des monstres et combattez dans l’arène.">Brew potions, make monsters and fight in the arena.</p>
+            <a href="/games/monster-kitchen/" data-lang-link data-fr="Découvrir le jeu ↗">Explore the game ↗</a>
           </article>
           <article class="project egg">
             <img class="project-icon" src="/games/idle-egg-tycoon/assets/icon.png" alt="" width="512" height="512" loading="lazy">

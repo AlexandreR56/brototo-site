@@ -37,6 +37,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://brototo.fr/games/idle-egg-tycoon/"/>
   </url>
   <url>
+    <loc>https://brototo.fr/games/monster-kitchen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brototo.fr/games/monster-kitchen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://brototo.fr/games/monster-kitchen/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brototo.fr/games/monster-kitchen/"/>
+  </url>
+  <url>
+    <loc>https://brototo.fr/games/monster-kitchen/?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brototo.fr/games/monster-kitchen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://brototo.fr/games/monster-kitchen/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brototo.fr/games/monster-kitchen/"/>
+  </url>
+  <url>
     <loc>https://brototo.fr/privacy/</loc>
   </url>
 </urlset>
